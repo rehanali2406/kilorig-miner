@@ -23,7 +23,7 @@ chmod +x kilorig-miner
 
 ### Hive OS (Custom Miner Flight Sheet)
 1. **Coin:** `LLTC` | **Pool:** `Configure in miner` | **Miner:** `Custom`
-2. **Installation URL:** `https://github.com/rehanali2406/kilorig-miner/releases/download/v1.0.0/kilorig-hiveos.tar.gz`
+2. **Installation URL:** `https://github.com/rehanali2406/kilorig-miner/releases/latest/download/kilorig-hiveos.tar.gz`
 3. **Hash algorithm:** `randomx`
 4. **Wallet and worker template:** `%WAL%.%WORKER_NAME%`
 5. **Pool URL:** `stratum.linklooot.com:3333` | **Pass:** `x`
