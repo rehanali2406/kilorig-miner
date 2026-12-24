@@ -36,7 +36,7 @@ chmod +x kilorig-miner
 ### 1. Download & Extract
 ```bash
 mkdir -p ~/kilorig-miner && cd ~/kilorig-miner
-wget https://github.com/rehanali2406/kilorig-miner/releases/download/v1.0.0/kilorig-miner-linux-amd64.tar.gz
+wget wget https://github.com/rehanali2406/kilorig-miner/releases/latest/download/kilorig-miner-linux-amd64.tar.gz
 tar -xzf kilorig-miner-linux-amd64.tar.gz
 chmod +x kilorig-miner
 ```
