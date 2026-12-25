@@ -109,3 +109,11 @@ pm2 startup
 ```bash
 pm2 logs kilorig-miner
 ```
+
+## Source Code
+
+The full open-source code for the LinkLooot (LLTC) RandomX PoW node and KiloRig miner is publicly available here:
+
+- **Node & Miner Repository:** https://github.com/rehanali2406/kilorig-core-geth
+- **Miner Source:** `cmd/kilorig-miner/main.go`
+- **RandomX Consensus:** `consensus/ethash/randomx.go`
